@@ -18,7 +18,7 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         web.setWebViewClient(new WebViewClient());
-        web.loadUrl("http://127.0.0.1:6185/fish/index.html");
+        web.loadUrl("http://127.0.0.1:6185/fish/index.html?v=2");
         setContentView(web);
     }
 
