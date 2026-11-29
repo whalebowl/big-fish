@@ -1,4 +1,3 @@
-```
 package com.whalebowl.bigfish;
 
 import android.app.Activity;
@@ -32,4 +31,3 @@ public class MainActivity extends Activity {
         return super.onKeyDown(keyCode, event);
     }
 }
-```
